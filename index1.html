@@ -11,15 +11,24 @@
 <body class="bg-gray-100 min-h-screen flex flex-col items-center justify-center p-6">
 
     <div class="bg-white shadow-lg rounded-lg p-6 w-full max-w-md">
-        <h1 class="font-bold text-medium justify-center ml-5">Welcome!</h1>
+        <h1 class="font-bold text-2xl justify-center ml-32 mb-1">Welcome!</h1>
 
         <!-- Form -->
-    <form id="userForm" class="space-y-4">
-        <input type="text" name="infoName" id="infoName" placeholder="Enter your name" class="p-4 m-5">
-        <input type="number" name="infoAge" id="infoAge" placeholder="Enter your age" class="p-4 m-5>
-        <button type="submit" class="bg-blue-500 text-white">save</button>
+    <form id="userForm" class="space-y-4 p-4">
+        <input type="text" name="infoName" id="infoName" placeholder="Enter your name" class="p-2 border rounded w-full" required>
+        <input type="number" name="infoAge" id="infoAge" placeholder="Enter your age" class="p-2 border rounded w-full" required >
+        <button type="submit" class="bg-blue-500 text-white p-2 border rounded w-full hover:bg-blue-600">save</button>
     </form>
     </div>
+    <!-- Output Section -->
+    <div id="output" class="mt-6 hidden">
+        <p id="greeting" class="text-lg font-semibold"></p>
+        <p id="adultContent" class="mt-2"></p>
+        <p id="ageInMonths" class="mt-2 font-medium"></p>
+        <div id="quotes" class="mt-4 space-y-2 text-sm italic text-gray-600"></div>
+    </div>
+
+<script src="script.js"></script>
     
 </body>
 </html>
